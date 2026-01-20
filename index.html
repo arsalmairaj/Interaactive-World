@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Natural Scene UI</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body class="overflow-hidden bg-black">
+  <div id="scene" class="relative w-screen h-screen overflow-hidden">
+    <div id="sky" class="absolute inset-0 bg-gradient-to-b from-indigo-900 via-sky-500 to-blue-300"></div>
+    <div id="sun" class="absolute bottom-[5%] w-40 h-40 rounded-full bg-yellow-300
+      shadow-[0_0_140px_50px_rgba(253,224,71,0.6)] z-40"></div>
+    <img src="assets/mountains.png" alt="Mountains" class="mountain-layer" />
+    <img src="assets/grass.png" alt="Grass Land" class="grass-layer" />
+    <div id="lightOverlay"></div>
+    <div class="absolute bottom-6 left-1/2 -translate-x-1/2
+      flex gap-4 px-6 py-3 rounded-full
+      bg-white/10 backdrop-blur-lg shadow-xl z-50">
+      <button class="control-btn">🌅</button>
+      <button class="control-btn">🌧️</button>
+      <button class="control-btn">❄️</button>
+      <button class="control-btn">🌙</button>
+
+    </div>
+    <div id="starsContainer" class="absolute inset-0 z-5 pointer-events-none"></div>
+    <div id="rainContainer" class="absolute inset-0 z-15 pointer-events-none"></div>
+    <div id="snowContainer" class="absolute inset-0 z-15 pointer-events-none"></div>
+    <div id="moon" class="absolute w-36 h-36 rounded-full bg-white
+      shadow-[0_0_80px_30px_rgba(255,255,255,0.4)] z-5 hidden"></div>
+
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
